@@ -53,34 +53,13 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
-
-  const name = document.getElementById('clientName').value.trim();
-  const email = document.getElementById('clientEmail').value.trim();
-  const type = document.getElementById('projectType').value;
-  const message = document.getElementById('projectMessage').value.trim();
-  const note = document.getElementById('formNote');
-
+  const value = id => document.getElementById(id).value.trim();
+  const fields = ['clientName', 'clientEmail', 'projectType', 'projectMessage'];
+  const [name, email, type, message] = fields.map(value);
   if (!name || !email || !type || !message) {
-    note.textContent = 'Please complete all fields before sending.';
+    document.getElementById('formNote').textContent = 'Please complete all fields before sending.';
     return;
   }
-
-  // Replace this address with your real company email before launch.
-  const companyEmail = 'YOUR_EMAIL@example.com';
-
-  if (companyEmail === 'YOUR_EMAIL@example.com') {
-    note.textContent = 'The form is ready. PIXORA must add its real email address in script.js before accepting inquiries.';
-    return;
-  }
-
-  const subject = encodeURIComponent('New PIXORA Project Inquiry — ' + type);
-  const body = encodeURIComponent(
-    'Name: ' + name + '\n' +
-    'Email: ' + email + '\n' +
-    'Service: ' + type + '\n\n' +
-    'Project details:\n' + message
-  );
-
-  window.location.href = `mailto:${companyEmail}?subject=${subject}&body=${body}`;
-  note.textContent = 'Your email application is opening. Please send the prepared message.';
+  const text = `New project inquiry\nName: ${name}\nEmail: ${email}\nService: ${type}\nDetails: ${message}`;
+  location.href = 'https://wa.me/201141211276?text=' + encodeURIComponent(text);
 });

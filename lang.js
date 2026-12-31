@@ -55,7 +55,7 @@ Create|نصمم
 We turn the selected direction into thoughtful design.|نحول الفكرة المختارة إلى تصميم متقن.
 Deliver|نسلم
 We refine, finalize, and deliver your project files.|نراجع ونسلمك ملفات المشروع.
-WHY PIXORA|لماذا PIXORA
+05 / WHY PIXORA|05 / لماذا PIXORA
 Built around|مصمم حول
 your brand.|علامتك.
 Made for you|مخصص لك
@@ -64,7 +64,7 @@ Clear process|خطوات واضحة
 You know what happens at each step.|تعرف ما يحدث في كل خطوة.
 Easy contact|تواصل سهل
 Reach us directly on WhatsApp.|كلمنا مباشرة على واتساب.
-PACKAGES|الباقات
+06 / PACKAGES|06 / الباقات
 Choose your|اختار
 start.|بدايتك.
 Starter|البداية
@@ -74,7 +74,7 @@ Post and story designs for your pages.|تصميمات بوستات وستوري 
 Full Brand|الهوية الكاملة
 Identity, social media and packaging.|هوية وسوشيال وتغليف.
 Ask for a quote|اطلب عرض سعر
-FAQ|الأسئلة الشائعة
+07 / FAQ|07 / الأسئلة الشائعة
 Common|أسئلة
 questions.|متكررة.
 How do I start?|أبدأ إزاي؟
@@ -83,7 +83,7 @@ How long does a project take?|المشروع بياخد وقت قد إيه؟
 It depends on the size of the work. We agree on a timeline before starting.|حسب حجم الشغل، ونتفق على الميعاد قبل البدء.
 How much does it cost?|التكلفة كام؟
 We send a quote after we understand what you need.|نرسل لك السعر بعد ما نفهم طلبك.
-05 / HAVE A PROJECT IN MIND?|05 / عندك مشروع؟
+08 / HAVE A PROJECT IN MIND?|08 / عندك مشروع؟
 Let's make|يلا نعمل
 something|حاجة
 remarkable.|مميزة.
